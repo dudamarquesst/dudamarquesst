@@ -15,17 +15,6 @@
 
 </div>
 
-
-## GitHub Analytics
-
-<br>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=dudamarquesst&theme=gruvbox&hide_border=true"/>
-
-</div>
-
 ## Connect With Me
 
 <div align="center">
